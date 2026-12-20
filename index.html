@@ -22,6 +22,7 @@
      <style type="text/tailwindcss">
       @theme {
         --color-bike-primary: #E76F51;
+        --color-bike-primary-bg: rgba(231, 111, 81, 0.1);
       }
     </style>
 
@@ -29,35 +30,106 @@
 <body class="poppins-regular">
     <!-- Header section -->
     <header class="md:container mx-auto">
-        <div class="navbar bg-base-100 shadow-sm">
-  <div class="flex-1">
-    <div class="dropdown">
-      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-        <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      <nav class="navbar bg-base-100 shadow-sm my-12">
+        <div class="flex-1">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> 
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> 
+              </svg>
+            </div>
+            <ul
+              tabindex="-1"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+              <li><a>Home</a></li>
+              <li><a>Shop</a></li>
+              <li><a>News</a></li>
+              <li><a>Contact</a></li>
+            </ul>
+          </div>
+          <a class="font-bold text-xl">Go Ride</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <li><a>Home</a></li>
+            <li><a>Shop</a></li>
+            <li><a>News</a></li>
+            <li><a>Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn bg-bike-primary text-white">Login</a>
+        </div>
+      </nav>
+      <!-- Slider/Carousel -->
+      <div class="carousel w-full rounded-sm bg-bike-primary-bg mb-44">
+        <!-- Slide 1 -->
+        <div id="slide1" class="carousel-item relative w-full">
+          <div class="flex flex-col lg:flex-row gap-3 items-center p-4 md:p-24">
+            <!-- text content -->
+             <article class="lg:w-1/2">
+              <h1 class="font-bold text-6xl leading-20 mb-5">Ride-on R15 V4 with smile</h1>
+              <p class="font-light leading-6 text-black/80 mb-7">In Bangladesh, the Indonesian-spec Yamaha R15 V4 typically costs around BDT 710,000 for a new CBU import, while used/registered units generally run between BDT 450,000 and BDT 559,000 depending on model year, mileage, and papers.</p>
+              <button class="btn bg-bike-primary text-white">Purchase</button>
+             </article>
+            <!-- image content -->
+             <div>
+               <img
+               alt="bike1"
+               src="images/slider/bike1.png"
+               class="w-full" width="406" height="343" />
+             </div>
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+              <a href="#slide3" class="btn btn-circle">❮</a>
+              <a href="#slide2" class="btn btn-circle">❯</a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div id="slide2" class="carousel-item relative w-full">
+          <div class="flex flex-col lg:flex-row gap-3 items-center p-4 md:p-24">
+            <!-- text content -->
+             <article class="lg:w-1/2">
+              <h1 class="font-bold text-6xl leading-20 mb-5">Ride-on R15 V4 with smile</h1>
+              <p class="font-light leading-6 text-black/80 mb-7">In Bangladesh, the Indonesian-spec Yamaha R15 V4 typically costs around BDT 710,000 for a new CBU import, while used/registered units generally run between BDT 450,000 and BDT 559,000 depending on model year, mileage, and papers.</p>
+              <button class="btn bg-bike-primary text-white">Purchase</button>
+             </article>
+            <!-- image content -->
+             <div>
+               <img
+               alt="bike1"
+               src="images/slider/bike2.png"
+               class="w-full" width="482" height="385" />
+             </div>
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+              <a href="#slide1" class="btn btn-circle">❮</a>
+              <a href="#slide3" class="btn btn-circle">❯</a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div id="slide3" class="carousel-item relative w-full">
+          <div class="flex flex-col lg:flex-row gap-3 items-center p-4 md:p-24">
+            <!-- text content -->
+             <article class="lg:w-1/2">
+              <h1 class="font-bold text-6xl leading-20 mb-5">Ride-on R15 V4 with smile</h1>
+              <p class="font-light leading-6 text-black/80 mb-7">In Bangladesh, the Indonesian-spec Yamaha R15 V4 typically costs around BDT 710,000 for a new CBU import, while used/registered units generally run between BDT 450,000 and BDT 559,000 depending on model year, mileage, and papers.</p>
+              <button class="btn bg-bike-primary text-white">Purchase</button>
+             </article>
+            <!-- image content -->
+             <div>
+               <img
+               alt="bike3"
+               src="images/slider/bike3.png"
+               class="w-full" width="440" height="353" />
+             </div>
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+              <a href="#slide2" class="btn btn-circle">❮</a>
+              <a href="#slide1" class="btn btn-circle">❯</a>
+            </div>
+          </div>
+        </div>        
       </div>
-      <ul
-        tabindex="-1"
-        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Home</a></li>
-        <li><a>Shop</a></li>
-        <li><a>News</a></li>
-        <li><a>Contact</a></li>
-      </ul>
-    </div>
-    <a class="font-bold text-xl">Go Ride</a>
-  </div>
-  <div class="navbar-center hidden lg:flex">
-    <ul class="menu menu-horizontal px-1">
-      <li><a>Home</a></li>
-        <li><a>Shop</a></li>
-        <li><a>News</a></li>
-        <li><a>Contact</a></li>
-    </ul>
-  </div>
-  <div>
-    <a class="btn bg-bike-primary text-white">Login</a>
-  </div>
-</div>
     </header>
      <!-- Main section -->
       <main class="md:container mx-auto"></main>
